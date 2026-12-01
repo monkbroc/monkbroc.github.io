@@ -19,3 +19,6 @@
 
 # Ignore Bower directory
 /bower_components
+
+# Plaintext recovery content (never commit, see `rake recovery`)
+/recovery/content.html

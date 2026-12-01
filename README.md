@@ -21,3 +21,10 @@ in the source branch.
 
 `rake deploy`
 
+
+### Recovery page
+
+`/recovery` is encrypted with [StatiCrypt](https://github.com/robinmoisson/staticrypt).
+Put the plaintext in `recovery/content.html` (gitignored), then run
+`rake recovery` and enter the password when prompted. This writes the
+encrypted page to `source/recovery/index.html`; commit that and deploy.
