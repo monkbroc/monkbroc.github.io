@@ -6,7 +6,7 @@ title: "My projects"
 .page-content-header.projects
 .page-content
   %section
-    %h2= data.page.title
+    %h2= current_page.data.title
     %p Here are some interesting projects I've worked on over the years.
     %ul.project-lists
       - data.projects.each do |project|

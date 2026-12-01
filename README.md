@@ -11,6 +11,7 @@ in the source branch.
 1. Clone repository
 2. Install ruby and bundler for your system
 3. `bundle install`
+4. `npx bower install`
 
 ### To run in development
 

@@ -1,9 +1,15 @@
 source 'https://rubygems.org'
 
-gem "middleman", "~> 3.3.7"
+gem "middleman", "~> 4.5"
+
+# Asset pipeline (Sprockets) for //= require and Bower components
+gem "middleman-sprockets", "~> 4.1"
+
+# Haml 6 removed helpers like `succeed`
+gem "haml", "~> 5.2"
 
 # Live-reloading plugin
-gem "middleman-livereload", "~> 3.1.0"
+gem "middleman-livereload"
 
 # Auto-generate favicon and touch icon
 gem "middleman-favicon-maker"

@@ -6,5 +6,4 @@
   .project-details
     .project-title= project.title
     .project-description
-      :markdown
-        #{project.description}
+      = Kramdown::Document.new(project.description).to_html

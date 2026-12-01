@@ -1,13 +1,4 @@
 ###
-# Compass
-###
-
-# Change Compass configuration
-# compass_config do |config|
-#   config.output_style = :compact
-# end
-
-###
 # Page options, layouts, aliases and proxies
 ###
 
@@ -58,15 +49,14 @@ set :js_dir, 'js'
 
 set :images_dir, 'images'
 
-# Bower support
-after_configuration do
-  sprockets.append_path File.join root, 'bower_components'
-end
+# Asset pipeline with Bower support
+activate :sprockets, supported_output_extensions: ['.js']
+sprockets.append_path File.join(root, 'bower_components')
+set :sass_assets_paths, [File.join(root, "bower_components")]
 
 
 # Build-specific configuration
 configure :build do
-  # For example, change the Compass output style for deployment
   #activate :minify_css
 
   # Minify Javascript on build
